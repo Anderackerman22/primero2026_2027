@@ -50,7 +50,11 @@ public class NotaFinalUnidad1 {
         }
 
         // Mostrar reporte final
+<<<<<<< HEAD
         System.out.println("\n===== REPORTE FINAL =====");
+=======
+        System.out.println("\n REPORTE FINAL ");
+>>>>>>> ce59604 (Ejercicios de programacion Unidad 2)
         System.out.printf("Evaluación individual: %.2f%n", individual);
         System.out.printf("Trabajo grupal: %.2f%n", grupal);
         System.out.printf("Evaluación final: %.2f%n", evaluacionFinal);
